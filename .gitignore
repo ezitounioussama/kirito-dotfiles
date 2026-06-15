@@ -1,0 +1,34 @@
+# Backups
+*.bak
+*.bak.*
+*.backup
+
+# Secrets and credentials
+.env
+.env.*
+credentials*
+*.key
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Compiled
+*.o
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+
+# Runtime
+*.pid
+*.sock
